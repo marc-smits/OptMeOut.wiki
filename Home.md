@@ -7,7 +7,7 @@ The form will be generated using JSON (either JSON schema or JSON FORMS) and dep
 A list of possible recipients is provided per country. All the possible opt outs will be supported for all countries.
 
 The basic structure will be:
-Country:
-* Form steps
-  * For each step:
-    * Form fields and their respective values.
+* Country:
+  * Form steps
+    * For each step:
+      * Form fields and their respective values.
