@@ -10,10 +10,10 @@ The website is developed 'zero-knowledge'. We do not store any information on th
 
 # Development
 ## Stucture & nav
-Home (the form)
-About (splash screen)
-Privacy page (splash screen)
-Language switch
+- Home (the form)
+- About (splash screen)
+- Privacy page (splash screen)
+- Language switch
 
 ## Form
 The form will be generated based on JSON Schemas that represent the forms. Using [JSON Editor](https://github.com/json-editor/json-editor#json-editor) we have a flexible form builder that allows us to build different forms for different needs based on different countries.
