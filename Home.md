@@ -1,4 +1,3 @@
-# Project
 This project aims to implement a webpage that allows natural persons residing in the European Union to send a letter to their GP (or other healthcare provider) stating they wish to opt-out of the European Health Data Space. 
 
 There are two 'opt-outs':
