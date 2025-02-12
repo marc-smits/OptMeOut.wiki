@@ -24,8 +24,7 @@ This diagram shows the interactions that happen when a user visits the site, pla
 
 This diagram shows the interactions between the Server and the postal provider that need to happen periodically to send the letters. This could be implemented with e.g. a cron job. It will clear out the queue that has been built up during the user interactions above. Any personal data that has been stored will be removed the moment the letter has been handed over to the postal provider.
 
-![sequence_loop](https://github.com/user-attachments/assets/01341bf6-2148-4883-ba3a-f6123496a60c)
-
+![sequence_loop](https://github.com/user-attachments/assets/81ed8354-db01-4ef6-9bfb-1c1122c5fe51)
 
 # Implications
 The implications of the design on our aforementioned principles:
