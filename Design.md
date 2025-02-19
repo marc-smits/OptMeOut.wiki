@@ -40,6 +40,7 @@ This risk will be mitigated by blocking a second letter that has a €0,01 payme
 - Hash this identifier (to ensure anonimity of the account-holder)
 - Check the hash against hashes that we have stored 
 - When needed, inform the user that their letter has not been send and why
+- Store the identifier
 
 # Implications
 The implications of the design on our aforementioned principles:
