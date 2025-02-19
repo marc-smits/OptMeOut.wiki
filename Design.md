@@ -4,7 +4,7 @@ In essence, the application functions as a small webshop. Users place an 'order'
 
 In our design, we consider the following principles:
 * **Reliable:** We have to ensure that any order that has been paid for is also sent
-* **Abuse:** We have to limit the possibility of abuse (e.g. someone using the service to send their own PDFs for cheap)
+* **Abuse:** We have to limit the possibility of [abuse](https://github.com/marc-smits/OptMeOut/wiki/Design#abuse)
 * **Zero-knowledge:** There is a wish for the application to be zero knowledge. That is not storing any information on users on our end. 
 
 The last requirement is difficult to combine with the two above. Not storing any information at all makes it difficult to ensure that for everyone who has paid, a letter is sent and that the system cannot be abused. The design will therefore focus on limiting the amount of data stored as much as possible. It will also limit the amount of time it needs to store this data as much as possible.
@@ -27,19 +27,19 @@ This diagram shows the interactions between the Server and the postal provider t
 ![sequence_loop](https://github.com/user-attachments/assets/81ed8354-db01-4ef6-9bfb-1c1122c5fe51)
 
 ## Abuse
-We identify the following ways of potential abuse
+We identify the following ways of potential abuse:
 1. Users sending their own PDF for €0.01 to any address
 
 This risk will be mitigated by generating the PDF on the server, where it will be stored temporarily. 
 
-2. Users sending a large amount of letters causing disruption
+2. Users sending a large amount of letters for €0.01, raising costs
 
 This risk will be mitigated by blocking a second letter that has a €0,01 payment
 - After a €0,01 payment has been made
 - We use the identifier from the account-holder
-- Hash this identifier to ensure anonimity of the account-holder
+- Hash this identifier (to ensure anonimity of the account-holder)
 - Check the hash against hashes that we have stored 
-- Inform the user that their letter has not been send and why
+- When needed, inform the user that their letter has not been send and why
 
 # Implications
 The implications of the design on our aforementioned principles:
