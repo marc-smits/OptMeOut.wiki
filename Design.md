@@ -26,6 +26,21 @@ This diagram shows the interactions between the Server and the postal provider t
 
 ![sequence_loop](https://github.com/user-attachments/assets/81ed8354-db01-4ef6-9bfb-1c1122c5fe51)
 
+## Abuse
+We identify the following ways of potential abuse
+1. Users sending their own PDF for €0.01 to any address
+
+This risk will be mitigated by generating the PDF on the server, where it will be stored temporarily. 
+
+2. Users sending a large amount of letters causing disruption
+
+This risk will be mitigated by blocking a second letter that has a €0,01 payment
+- After a €0,01 payment has been made
+- We use the identifier from the account-holder
+- Hash this identifier to ensure anonimity of the account-holder
+- Check the hash against hashes that we have stored 
+- Inform the user that their letter has not been send and why
+
 # Implications
 The implications of the design on our aforementioned principles:
 * **Reliable:** This is ensured. Since the orders are stored in a database until they are fulfilled, we can ensure they will get sent even when, for example, the postal provider is down for maintenance.
