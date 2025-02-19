@@ -36,11 +36,11 @@ This risk will be mitigated by generating the PDF on the server, where it will b
 
 This risk will be mitigated by blocking a second letter that has a €0,01 payment
 - After a €0,01 payment has been made;
-- We use the identifier from the account-holder;
-- Hash this identifier (to ensure anonimity of the account-holder);
-- Check the hash against hashes that we have stored ;
-- Store the hash,
-- or inform the user that their letter has not been send and why.
+- we use the identifier from the account-holder;
+- hash this identifier (to ensure anonimity of the account-holder);
+- check the hash against hashes that we have stored ;
+- if found: inform the user that their letter has not been send and why.
+- if not: store the new hash
 
 # Implications
 The implications of the design on our aforementioned principles:
